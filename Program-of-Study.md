@@ -28,10 +28,10 @@ Degree completion requirements: GPA of 3.0 in 30 credit hours of coursework, sup
      - credits obtained: 17
 ## 2020 Spring 
 - IPM 5305 Principles of Pesticide (3 credits) 
-- Need one more course here (3 credits)
+- ARG 5444 Ecophysiology of Crops (3 credits)
      - credits obtained: 23
 ## 2020 Fall
-- ARG 5444 Ecophysiology of Crops (3 credits)
+- SWS 5246 Water Sustainability (3 credits)
 - AGR 6933 Graduate Agronomy (Exit) Seminar) (1 credit)
 - AGR/SWS 6971 Master’s Research (3 credits) at ECHO
      - credits obtained: 30
